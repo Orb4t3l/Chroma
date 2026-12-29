@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "chroma:item/chroma_brush",
+    "layer1": "chroma:item/chroma_brush_start",
+    "layer2": "chroma:item/chroma_brush_end"
+  }
+}
