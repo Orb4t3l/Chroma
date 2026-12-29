@@ -1,0 +1,47 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "chroma:chroma_stained_glass_pane",
+          "functions": [
+            {
+              "function": "minecraft:copy_nbt",
+              "source": "block_entity",
+              "ops": [
+                {
+                  "source": "Color",
+                  "target": "ChromaColor",
+                  "op": "replace"
+                },
+                {
+                  "source": "Color",
+                  "target": "BlockEntityTag.Color",
+                  "op": "replace"
+                },
+                {
+                  "source": "GradientEnd",
+                  "target": "ChromaGradientEnd",
+                  "op": "replace"
+                },
+                {
+                  "source": "GradientEnd",
+                  "target": "BlockEntityTag.GradientEnd",
+                  "op": "replace"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}
